@@ -30,9 +30,9 @@
 body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Poppins,system-ui,sans-serif;line-height:1.1;text-wrap:balance;margin:0;font-weight:600;letter-spacing:-.01em}
 a{color:inherit}.wrap{max-width:1160px;margin:0 auto;padding:0 max(4vw,16px)}
-.btn{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:6px 6px 6px 22px;border-radius:99px;font-weight:600;text-decoration:none;border:0;font-size:15px;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:6px 6px 6px 22px;border-radius:99px;font-weight:600;text-decoration:none;border:1.5px solid var(--esp);background:#fff;color:var(--esp);font-size:15px;white-space:nowrap;transition:background .2s,color .2s}.btn:hover{background:#faf7f5}
 .btn i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;font-style:normal}
-.btn.car{background:var(--car);border-color:var(--car);color:var(--ink)}
+.btn.car{background:#fff;border-color:var(--esp);color:var(--esp)}
 .eyebrow{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:500;margin-bottom:12px}.eyebrow b{display:flex}.eyebrow b::before,.eyebrow b::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--ink)}.eyebrow b::after{background:var(--car);margin-left:-3px}
 .hl{color:var(--car)}.spark{display:inline-block;width:.42em;vertical-align:top;margin-left:2px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--car2);outline-offset:3px}
@@ -75,7 +75,7 @@ nav.open .burger span{background:transparent}nav.open .burger span::before{trans
 .hsub{margin:22px auto 0;display:flex;align-items:center;gap:6px;max-width:520px;background:#fff;border:0;border-radius:99px;padding:5px 5px 5px 20px;box-shadow:0 10px 30px #2415101f;position:relative;z-index:3}
 .hs-ic{flex:none;width:36px;height:36px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--car)}
 .hsub input{flex:1;border:0;outline:0;font:16px Poppins,system-ui,sans-serif;background:none;color:var(--ink);min-height:44px;padding:0 6px}
-.nlf button{display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;background:var(--car);color:var(--esp);font:600 15px Poppins,system-ui,sans-serif;border-radius:99px;padding:6px 6px 6px 20px;min-height:46px;white-space:nowrap}.nlf button i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--esp);color:#fff;font-style:normal}
+.nlf button{display:inline-flex;align-items:center;gap:10px;border:1.5px solid var(--esp);cursor:pointer;background:#fff;color:var(--esp);font:600 15px Poppins,system-ui,sans-serif;border-radius:99px;padding:6px 6px 6px 20px;min-height:46px;white-space:nowrap}.nlf button i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--esp);color:#fff;font-style:normal}
 .hs-note{margin:10px 0 0;font-size:14px;color:var(--mute)}.hs-note a{color:var(--car);font-weight:600}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .nl-msg{font-size:14px;margin-top:8px;color:var(--car);font-weight:600}
@@ -126,7 +126,7 @@ nav.open .burger span{background:transparent}nav.open .burger span::before{trans
         </div>
       </div>
       <div class="pic">
-        <div class="arc" aria-hidden="true"></div>
+        
         <img src="hero2.webp" alt="Joycelyn Otchere smiling, arms crossed">
         <div class="cta"><a class="btn car" href="#work">Portfolio <i>→</i></a><a class="btn ghost" href="https://calendar.app.google/ZAv1asUXdLbtThfFA">Hire Me</a></div>
       </div>
@@ -232,7 +232,7 @@ nav.open .burger span{background:transparent}nav.open .burger span::before{trans
 .about h2{font-size:clamp(28px,4vw,46px)}.about .eyebrow b::before{background:#fff}
 .about p{color:#dccdc1;max-width:52ch;font-size:17px}
 .sign{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:28px}
-.btn.dk{background:var(--car);color:var(--esp);padding-left:26px}.btn.dk i{background:#fff;color:var(--esp)}
+.btn.dk{background:#fff;color:var(--esp);padding-left:26px}.btn.dk i{background:var(--esp);color:#fff}
 .sig{font:44px/1 "Mrs Saint Delafield",cursive;color:#fff}
 @media(max-width:820px){.ab{grid-template-columns:1fr}.card{margin:40px auto 30px;width:100%}}
 </style>
