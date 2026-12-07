@@ -42,7 +42,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--car2);outline-offse
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="tick" viewBox="0 0 20 20"><path d="M6 13 2 9M10 11V3M14 13l4-4" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></symbol>
-  <symbol id="star4" viewBox="0 0 24 24"><path d="M12 0c.8 6.4 4.8 10.6 12 12-7.2 1.4-11.2 5.6-12 12-.8-6.4-4.8-10.6-12-12C7.2 10.6 11.2 6.4 12 0Z" fill="currentColor"/></symbol>
+  <symbol id="star4" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="currentColor"/></symbol>
 </svg>
 
 <style>
@@ -72,7 +72,7 @@ nav.open .burger span{background:transparent}nav.open .burger span::before{trans
 .hero h1{font-size:clamp(32px,6vw,64px);margin:6px 0 8px;font-weight:700}
 .sub{color:var(--mute);margin:0;font-size:17px}
 .seal{position:absolute;right:max(1vw,4px);top:62px;width:118px;height:118px}.seal .rot{animation:spin 16s linear infinite;transform-origin:50% 50%}@keyframes spin{to{transform:rotate(360deg)}}
-.hsub{margin:22px auto 0;display:flex;align-items:center;gap:6px;max-width:520px;background:#f6f1ec;border:0;border-radius:99px;padding:5px 5px 5px 8px;box-shadow:0 10px 26px #24151014;position:relative;z-index:3}
+.hsub{margin:22px auto 0;display:flex;align-items:center;gap:6px;max-width:520px;background:#f6f1ec;border:0;border-radius:99px;padding:5px 5px 5px 20px;box-shadow:0 10px 26px #24151014;position:relative;z-index:3}
 .hs-ic{flex:none;width:36px;height:36px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--car)}
 .hsub input{flex:1;border:0;outline:0;font:16px Poppins,system-ui,sans-serif;background:none;color:var(--ink);min-height:44px;padding:0 6px}
 .nlf button{display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;background:var(--car);color:var(--esp);font:600 15px Poppins,system-ui,sans-serif;border-radius:99px;padding:6px 6px 6px 20px;min-height:46px;white-space:nowrap}.nlf button i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--esp);color:#fff;font-style:normal}
@@ -101,7 +101,6 @@ nav.open .burger span{background:transparent}nav.open .burger span::before{trans
     <h1>I'm <span class="hl">Joycelyn Otchere</span><svg class="spark" viewBox="0 0 20 20" style="color:var(--ink)"><use href="#tick"/></svg></h1>
     <p class="sub">Founder &amp; Consultant based in Accra, Ghana</p>
     <form class="hsub nlf" autocomplete="on" action="https://app.kit.com/forms/10297224/subscriptions" method="post">
-      <span class="hs-ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
       <label class="vh" for="hs-email">Email address</label>
       <input id="hs-email" name="email_address" type="email" required placeholder="Your email for the newsletter">
       <button type="submit">Subscribe <i>→</i></button>
@@ -241,8 +240,6 @@ nav.open .burger span{background:transparent}nav.open .burger span::before{trans
   <div class="wrap ab">
     <div class="card">
       <div class="oct">
-        <svg width="54" height="54" style="left:7%;top:12%"><use href="#star4"/></svg>
-        <svg width="40" height="40" style="right:8%;top:42%"><use href="#star4"/></svg>
       </div>
       <img src="about2.webp" alt="" loading="lazy">
       <div class="pills" aria-hidden="true">
