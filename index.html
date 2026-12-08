@@ -147,6 +147,7 @@ nav.open .burger span{background:transparent}nav.open .burger span::before{trans
 .track{display:flex;align-items:center;gap:40px;width:max-content;animation:slide 30s linear infinite;font:600 clamp(18px,2.3vw,24px) Poppins,system-ui,sans-serif;white-space:nowrap}
 .track svg{width:22px;height:22px;color:var(--car)}
 @keyframes slide{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.marq .track{animation:slide 60s linear infinite!important}}
 </style>
 <div class="marq" aria-hidden="true"><div class="track" id="track"></div></div>
 
