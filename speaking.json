@@ -1,0 +1,247 @@
+[
+ {
+  "kind": "Speaking",
+  "date": "2026-11",
+  "when": "Nov 2026",
+  "role": "Speaker",
+  "title": "IgniteHER 4.0",
+  "host": "ImpactHER, with the African Union",
+  "place": "Online (3-day virtual conference)",
+  "about": "The Digital Edge: Leveraging AI and E-commerce Tools for Scaling your Business",
+  "stat": "154 business owners from 30 African countries joined the Kixara waitlist afterwards",
+  "quote": "",
+  "photos": [
+   "speaking/ignite-1-session.webp",
+   "speaking/ignite-2-slides.webp",
+   "speaking/ignite-3-qa.webp"
+  ],
+  "link": "",
+  "fit": "contain"
+ },
+ {
+  "kind": "Speaking",
+  "date": "2026-06",
+  "when": "Jun 2026",
+  "role": "Host",
+  "title": "Career Visibility Workshop for Tech Professionals",
+  "host": "Purpose Circles, with Paa Kwesi Folson and Gloria Norvor",
+  "place": "Google's Accra AI Community Centre",
+  "about": "Visibility engineering",
+  "stat": "",
+  "quote": "",
+  "photos": [
+   "speaking/purpose-circles-1-stage.webp",
+   "speaking/purpose-circles-2-group.webp",
+   "speaking/purpose-circles-3-audience.webp",
+   "speaking/purpose-circles-4-duo.webp",
+   "speaking/purpose-circles-5-speaker.webp",
+   "speaking/purpose-circles-6-speaker.webp",
+   "speaking/purpose-circles-7-audience.webp",
+   "speaking/purpose-circles-8-flipchart.webp"
+  ],
+  "link": ""
+ },
+ {
+  "kind": "Speaking",
+  "date": "2026-06",
+  "when": "Jun 2026",
+  "role": "Podcast guest",
+  "title": "The Reverb, episode 15: The User We'll Never Forget",
+  "host": "Sandbox Réseau, with Maxwell Cofie",
+  "place": "Podcast",
+  "about": "How a cold Snapchat message to Kixara's first user rewrote the product roadmap",
+  "stat": "",
+  "quote": "",
+  "photos": [
+   "speaking/reverb-cover.webp"
+  ],
+  "link": ""
+ },
+ {
+  "kind": "Speaking",
+  "date": "2026-04",
+  "when": "Apr 2026",
+  "role": "Speaker",
+  "title": "AI Skills Fest 2026",
+  "host": "",
+  "place": "Accra",
+  "about": "Using AI to build your own data projects",
+  "stat": "100+ participants",
+  "quote": "",
+  "photos": [
+   "speaking/ai-skills-fest-2026.webp"
+  ],
+  "link": "https://www.linkedin.com/posts/joycelynotchere_ive-finished-the-course-now-what-9-share-7450113280058126336-OHZR/"
+ },
+ {
+  "kind": "Speaking",
+  "date": "2026-03-06",
+  "when": "6 Mar 2026",
+  "role": "Host",
+  "title": "Career Clarity Workshop",
+  "host": "Purpose Circles, with Elena Grabocka",
+  "place": "LinkedIn Live",
+  "about": "Finding clarity and a strong why for your career transition",
+  "stat": "",
+  "quote": "",
+  "photos": [
+   "speaking/career-clarity-2026.webp"
+  ],
+  "link": "https://www.linkedin.com/posts/joycelynotchere_its-only-march-theres-still-time-to-acquire-share-7434536806240649216-lfVR/",
+  "fit": "contain"
+ },
+ {
+  "kind": "Speaking",
+  "date": "2026-03",
+  "when": "Mar 2026",
+  "role": "Speaker",
+  "title": "IWD 2026 Skill Swap Webinar",
+  "host": "DataHER Africa",
+  "place": "Online",
+  "about": "How to generate custom datasets with AI for real-world data projects",
+  "stat": "",
+  "quote": "",
+  "photos": [
+   "speaking/dataher-iwd-2026.webp"
+  ],
+  "link": "https://www.linkedin.com/posts/most-people-dont-struggle-because-they-lack-share-7444896582463864832-7pvM/",
+  "fit": "contain"
+ },
+ {
+  "kind": "Speaking",
+  "date": "2025-12-12",
+  "when": "12 Dec 2025",
+  "role": "Speaker",
+  "title": "Building Your Future in AI & Data Science",
+  "host": "Data Science in Focus, with Elom Goka",
+  "place": "British Council, Accra",
+  "about": "How to start, grow and excel in AI and data science",
+  "stat": "",
+  "quote": "",
+  "photos": [
+   "speaking/british-council-2025.webp"
+  ],
+  "link": "https://www.linkedin.com/posts/elom-goka_ai-datascience-machinelearning-share-7401706158828228609-PgCy/",
+  "fit": "contain"
+ },
+ {
+  "kind": "Speaking",
+  "date": "2025-12-05",
+  "when": "5 Dec 2025",
+  "role": "Speaker",
+  "title": "Beating Imposter Syndrome",
+  "host": "TechStorm Global",
+  "place": "Online (Google Meet)",
+  "about": "Beating imposter syndrome as a young professional in tech",
+  "stat": "",
+  "quote": "",
+  "photos": [
+   "speaking/techstorm-2025.webp"
+  ],
+  "link": "https://www.linkedin.com/posts/techstorm-beatingimpostersyndrome-womeninstem-share-7401880250810503169-WQCQ/",
+  "fit": "contain"
+ },
+ {
+  "kind": "Speaking",
+  "date": "2025-12-05",
+  "when": "5 Dec 2025",
+  "role": "Speaker",
+  "title": "Women in Tech Summit",
+  "host": "The African Female Initiative",
+  "place": "Online (Google Meet)",
+  "about": "Career opportunities and industry insights in tech",
+  "stat": "",
+  "quote": "",
+  "photos": [
+   "speaking/women-in-tech-summit-1.webp",
+   "speaking/women-in-tech-summit-2.webp"
+  ],
+  "link": "https://www.linkedin.com/posts/joycelynotchere_ladies-ready-to-break-into-tech-in-2026-ugcPost-7401556105279188992-571P/",
+  "fit": "contain"
+ },
+ {
+  "kind": "Training",
+  "date": "2025-09-06",
+  "when": "6 Sep 2025",
+  "role": "Trainer",
+  "title": "Data Analytics Internship for Women",
+  "host": "Only Quality Data",
+  "place": "Live online, 7 weeks",
+  "about": "Excel, Power BI, MySQL and generative AI, with 4+ real projects",
+  "stat": "",
+  "quote": "",
+  "photos": [
+   "speaking/oqd-witech-internship-2025.webp"
+  ],
+  "link": "https://www.linkedin.com/posts/joycelynotchere_two-months-thats-how-it-all-began-for-me-ugcPost-7359911716140318720-m9z8/",
+  "fit": "contain"
+ },
+ {
+  "kind": "Speaking",
+  "date": "2025-08",
+  "when": "Aug 2025",
+  "role": "Speaker",
+  "title": "Girls in Tech Summit",
+  "host": "Department of ICT Education, University of Education, Winneba",
+  "place": "University of Education, Winneba",
+  "about": "My transition from accounting to data analytics",
+  "stat": "1,000+ attendees, about 500 of them high school girls",
+  "quote": "",
+  "photos": [
+   "speaking/girls-in-tech-1-stage.webp",
+   "speaking/girls-in-tech-2-hall.webp",
+   "speaking/girls-in-tech-3-audience.webp",
+   "speaking/girls-in-tech-4-group.webp"
+  ],
+  "link": "https://www.linkedin.com/posts/joycelynotchere_i-shared-my-transition-journey-from-accounting-ugcPost-7363177834204274688-l9bs/"
+ },
+ {
+  "kind": "Speaking",
+  "date": "2025-06",
+  "when": "Jun 2025",
+  "role": "Panelist",
+  "title": "Ghana Data Science Summit 2025 (IndabaX Ghana)",
+  "host": "Ashesi University, CS/IS Department",
+  "place": "Ashesi University",
+  "about": "How people with no coding background can use LLMs and AI tools like Lovable to start a tech venture",
+  "stat": "",
+  "quote": "",
+  "photos": [
+   "speaking/indabax-2025.webp"
+  ],
+  "link": "https://www.linkedin.com/posts/gdss2025-indabax2025-ashesi-share-7341190136631566339-Qt3X/",
+  "fit": "contain"
+ },
+ {
+  "kind": "Training",
+  "date": "2025-04",
+  "when": "Apr 2025",
+  "role": "Trainer",
+  "title": "Data Analytics in Accounting",
+  "host": "Gambia Revenue Authority",
+  "place": "2-week training",
+  "about": "Deputy Directors in Internal Audit and Finance: transforming and analysing budgets, actuals and income statements with Excel, Power Query and Power BI",
+  "stat": "",
+  "quote": "“You have what it takes to lecture.” — a participant",
+  "photos": [
+   "speaking/gra-training-2025.webp"
+  ],
+  "link": "https://www.linkedin.com/posts/joycelynotchere_whew-what-a-refreshing-2-weeks-for-the-ugcPost-7323653780204359680-lRlL/"
+ },
+ {
+  "kind": "Training",
+  "date": "2025-03",
+  "when": "Mar 2025",
+  "role": "Lead trainer",
+  "title": "Women-in-Tech Data Analytics Internship, Cohort 3",
+  "host": "Only Quality Data",
+  "place": "Live online, 10+ weeks",
+  "about": "Women from banking, manufacturing, education, revenue mobilisation, NGOs and law learning data analytics from scratch",
+  "stat": "",
+  "quote": "",
+  "photos": [
+   "speaking/witech-cohort3-session.webp"
+  ],
+  "link": "https://www.linkedin.com/posts/joycelynotchere_dataanalytics-professionaldevelopment-womenintech-share-7311057182727258112-ATN-/"
+ }
+]

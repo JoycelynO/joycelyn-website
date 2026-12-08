@@ -64,7 +64,7 @@ nav.open .burger span{background:transparent}nav.open .burger span::before{trans
 </style>
 <nav aria-label="Main">
   <a class="logo" href="#top"><span class="face"><img src="face.webp" alt=""></span>Joy.</a>
-  <div class="links" id="menu"><a class="on" href="#top">Home</a><a href="#services">Services</a><a href="#work">Projects</a><div class="dd"><button class="dd-t" type="button" aria-expanded="false">About <svg aria-hidden="true" width="10" height="10" viewBox="0 0 12 12"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dd-m"><a href="#about">About me<small>Who I am and what I do</small></a><a href="#journey">My journey<small>From numbers to building</small></a></div></div><div class="dd"><button class="dd-t" type="button" aria-expanded="false">Resources <svg aria-hidden="true" width="10" height="10" viewBox="0 0 12 12"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dd-m"><a class="nav-ev" href="#events" hidden>Upcoming events<small>Workshops and live classes</small></a><a href="#newsletter">The Operator's Notes<small>My weekly newsletter</small></a></div></div><a href="#contact">Contact</a></div>
+  <div class="links" id="menu"><a class="on" href="#top">Home</a><a href="#services">Services</a><a href="#work">Projects</a><div class="dd"><button class="dd-t" type="button" aria-expanded="false">About <svg aria-hidden="true" width="10" height="10" viewBox="0 0 12 12"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dd-m"><a href="#about">About me<small>Who I am and what I do</small></a><a href="#journey">My journey<small>From numbers to building</small></a><a href="#speaking">Speaking &amp; training<small>Talks, panels and cohorts</small></a></div></div><div class="dd"><button class="dd-t" type="button" aria-expanded="false">Resources <svg aria-hidden="true" width="10" height="10" viewBox="0 0 12 12"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dd-m"><a class="nav-ev" href="#events" hidden>Upcoming events<small>Workshops and live classes</small></a><a href="#newsletter">The Operator's Notes<small>My weekly newsletter</small></a></div></div><a href="#contact">Contact</a></div>
   <a class="round" href="https://www.instagram.com/joycelynoa__/" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
   <a class="talk" href="https://calendar.app.google/ZAv1asUXdLbtThfFA">Let's Talk</a>
   <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button>
@@ -338,6 +338,73 @@ fetch('events.json',{cache:'no-cache'}).then(r=>r.json()).then(list=>{const toda
     <ol class="tl" id="tl"></ol>
   </div>
 </section>
+<style>
+.speak{padding:clamp(56px,7vw,96px) 0}
+.speak .head h2{font-size:clamp(26px,3.6vw,40px)}.speak .head p{color:var(--mute);max-width:52ch;margin:12px 0 0}
+.sp-stats{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}.sp-stats div{background:#fff;border-radius:16px;padding:12px 18px;box-shadow:0 4px 16px #24151012}.sp-stats b{display:block;font-size:22px;color:var(--esp)}.sp-stats span{font-size:13px;color:var(--mute)}
+.sp-filter{display:flex;gap:8px;margin:28px 0 8px}.sp-filter button{all:unset;cursor:pointer;font-size:14px;font-weight:600;padding:9px 18px;border-radius:99px;background:#fff;box-shadow:0 3px 12px #2415101a;color:var(--esp)}.sp-filter button[aria-pressed=true]{background:var(--esp);color:#fff}.sp-filter button:focus-visible{outline:2px solid var(--car)}
+.stl{position:relative;margin-top:24px;padding:4px 0 0 0}
+.stl::before{content:"";position:absolute;left:15px;top:0;bottom:0;width:2px;background:var(--line)}
+.stl-fill{position:absolute;left:15px;top:0;width:2px;background:var(--car);height:0}
+.stl-year{position:relative;z-index:1;margin:22px 0 16px}.stl-year span{display:inline-block;background:var(--esp);color:#fff;font-weight:700;font-size:14px;padding:7px 16px;border-radius:99px}
+.stl-item{position:relative;padding:0 0 22px 48px;opacity:0;transform:translateY(36px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.stl-item.in{opacity:1;transform:none}.stl-item.hide{display:none}
+.stl-item::after{content:"";position:absolute;top:34px;left:8px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--car);box-sizing:border-box;z-index:1;transition:background .4s .3s}.stl-item.in::after{background:var(--car)}
+.stl-card{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px #2415101a;transition:transform .25s,box-shadow .25s}.stl-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px #24151024}
+.stl-ph{all:unset;box-sizing:border-box;display:block;position:relative;width:100%;height:100%;min-height:220px;cursor:zoom-in;background:#f4ede7;overflow:hidden}
+.stl-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block;transition:transform .6s}.stl-ph.c img{object-fit:contain;padding:10px;box-sizing:border-box}.stl-card:hover .stl-ph img{transform:scale(1.04)}
+.stl-more{display:flex;justify-content:center;margin-top:6px}
+.stl-ph:focus-visible{outline:3px solid var(--car);outline-offset:-3px}
+.stl-n{position:absolute;right:12px;bottom:12px;background:#241510cc;color:#fff;font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:99px}
+.stl-b{padding:20px 22px 22px}
+.stl-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:var(--mute);margin-bottom:8px}
+.stl-tag{background:var(--car);color:var(--esp);font-weight:600;font-size:12px;padding:4px 11px;border-radius:99px}.stl-tag.t{background:var(--esp);color:#fff}
+.stl-b h3{font-size:19px;line-height:1.3;margin:0 0 4px}
+.stl-host{font-size:14px;font-weight:500;color:var(--esp);margin:0 0 10px}
+.stl-about{font-size:14.5px;color:var(--mute);margin:0}
+.stl-stat{margin:12px 0 0;font-size:14px;font-weight:600;color:#a8692f}
+.stl-quote{margin:12px 0 0;font-size:14px;font-style:italic;color:var(--esp);padding-top:10px;border-top:1px solid var(--line)}
+.stl-link{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:13.5px;font-weight:600;color:var(--esp);text-decoration:none}.stl-link:hover{color:#a8692f}
+.lb{position:fixed;inset:0;z-index:50;background:#140b08ee;display:none;align-items:center;justify-content:center;padding:60px 70px;box-sizing:border-box}.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 20px 60px #0008}
+.lb button{all:unset;cursor:pointer;position:absolute;width:48px;height:48px;border-radius:50%;background:#fff;color:var(--esp);display:grid;place-items:center;font-size:20px;font-weight:700}
+.lb .x{top:18px;right:18px}.lb .p{left:14px;top:50%;margin-top:-24px}.lb .nx{right:14px;top:50%;margin-top:-24px}.lb button:focus-visible{outline:3px solid var(--car)}
+.lb .c{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#e6d6c8;font-size:14px}
+@media(max-width:760px){.stl-item{padding-left:36px}.stl::before,.stl-fill{left:9px}.stl-item::after{left:2px}.stl-card{grid-template-columns:1fr}.stl-ph{aspect-ratio:16/10;height:auto;min-height:0}.lb{padding:60px 12px}.lb .p,.lb .nx{top:auto;bottom:14px;margin:0}.lb .p{left:calc(50% - 60px)}.lb .nx{right:calc(50% - 60px)}.lb .c{bottom:76px}}
+@media(prefers-reduced-motion:reduce){.stl-item{opacity:1;transform:none;transition:none}}
+</style>
+<section class="speak" id="speaking">
+  <div class="wrap">
+    <div class="head"><div><div class="eyebrow"><b></b>Speaking &amp; Training</div><h2>On stage and <span class="hl">in the room</span><svg class="spark" viewBox="0 0 20 20"><use href="#tick"/></svg></h2>
+      <p>Talks, panels, workshops and training cohorts on data, AI and building careers and businesses in tech.</p>
+      <div class="sp-stats"><div><b id="sp-n1">11</b><span>talks, panels &amp; workshops</span></div><div><b id="sp-n2">3</b><span>training cohorts</span></div><div><b>1,000+</b><span>in my biggest room</span></div><div><b>80+</b><span>women trained across 6 countries</span></div></div>
+    </div></div>
+    <div class="sp-filter" role="group" aria-label="Filter"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="Speaking" aria-pressed="false">Speaking</button><button type="button" data-f="Training" aria-pressed="false">Training</button></div>
+    <div class="stl" id="stl"><div class="stl-fill" id="stl-fill"></div></div>
+    <div class="stl-more" id="stl-more" hidden><button class="btn" type="button">Show all</button></div>
+  </div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photos"><img alt=""><button class="x" type="button" aria-label="Close">✕</button><button class="p" type="button" aria-label="Previous photo">←</button><button class="nx" type="button" aria-label="Next photo">→</button><div class="c"></div></div>
+<script>
+(function(){const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));const tl=document.getElementById('stl'),fill=document.getElementById('stl-fill');let data=[],io;
+function render(f){tl.querySelectorAll('.stl-year,.stl-item').forEach(n=>n.remove());let yr='',side=0;const list=data.filter(d=>f==='all'||d.kind===f);
+ list.forEach((d,i)=>{const y=d.date.slice(0,4);if(y!==yr){yr=y;const yy=document.createElement('div');yy.className='stl-year';yy.innerHTML='<span>'+y+'</span>';tl.appendChild(yy)}
+  const el=document.createElement('article');el.className='stl-item'+(f==='all'&&i>=6&&!window.__spAll?' hide':'');const n=d.photos.length;
+  el.innerHTML=`<div class="stl-card">${n?`<button class="stl-ph${d.fit==='contain'?' c':''}" type="button" aria-label="View photos: ${esc(d.title)}"><img src="${esc(d.photos[0])}" alt="${esc(d.title)}" loading="lazy">${n>1?`<span class="stl-n">${n} photos</span>`:''}</button>`:''}
+  <div class="stl-b"><div class="stl-meta"><span class="stl-tag${d.kind==='Training'?' t':''}">${esc(d.role)}</span><span>${esc(d.when)}</span></div><h3>${esc(d.title)}</h3><p class="stl-host">${esc([d.host,d.place].filter(Boolean).join(' · '))}</p><p class="stl-about">${esc(d.about)}</p>${d.stat?`<p class="stl-stat">${esc(d.stat)}</p>`:''}${d.quote?`<p class="stl-quote">${esc(d.quote)}</p>`:''}${d.link?`<a class="stl-link" href="${esc(d.link)}" target="_blank" rel="noopener">See the post ↗</a>`:''}</div></div>`;
+  const b=el.querySelector('.stl-ph');if(b)b.addEventListener('click',()=>openLb(d,0));tl.appendChild(el);io&&io.observe(el)});const mb=document.getElementById('stl-more');const hid=tl.querySelectorAll('.stl-item.hide').length;mb.hidden=!hid;mb.querySelector('button').textContent='Show all '+list.length;tl.querySelectorAll('.stl-year').forEach(y=>{let n=y.nextElementSibling;y.style.display=(n&&n.classList.contains('stl-item')&&n.classList.contains('hide'))?'none':''});progress()}
+const lb=document.getElementById('lb'),li=lb.querySelector('img'),lc=lb.querySelector('.c');let cur=null,k=0,back=null;
+function show(){li.src=cur.photos[k];li.alt=cur.title;lc.textContent=cur.title+(cur.photos.length>1?'  ·  '+(k+1)+' / '+cur.photos.length:'');lb.querySelector('.p').hidden=lb.querySelector('.nx').hidden=cur.photos.length<2}
+function openLb(d,j){cur=d;k=j;back=document.activeElement;show();lb.classList.add('on');document.body.style.overflow='hidden';lb.querySelector('.x').focus()}
+function close(){lb.classList.remove('on');document.body.style.overflow='';back&&back.focus()}
+lb.querySelector('.x').onclick=close;lb.querySelector('.p').onclick=()=>{k=(k-1+cur.photos.length)%cur.photos.length;show()};lb.querySelector('.nx').onclick=()=>{k=(k+1)%cur.photos.length;show()};
+lb.addEventListener('click',e=>{if(e.target===lb)close()});document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')lb.querySelector('.nx').click();if(e.key==='ArrowLeft')lb.querySelector('.p').click()});
+function progress(){const r=tl.getBoundingClientRect(),vh=innerHeight;const p=Math.max(0,Math.min(1,(vh*0.7-r.top)/r.height));fill.style.height=(p*r.height)+'px'}
+addEventListener('scroll',progress,{passive:true});addEventListener('resize',progress);
+if('IntersectionObserver' in window)io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.sp-filter button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.sp-filter button').forEach(x=>x.setAttribute('aria-pressed',x===b));render(b.dataset.f)});
+document.querySelector('#stl-more button').onclick=()=>{window.__spAll=1;render(document.querySelector('.sp-filter [aria-pressed=true]').dataset.f)};fetch('speaking.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{data=d;document.getElementById('sp-n1').textContent=d.filter(x=>x.kind==='Speaking').length;document.getElementById('sp-n2').textContent=d.filter(x=>x.kind==='Training').length;render('all');if(!io)tl.querySelectorAll('.stl-item').forEach(n=>n.classList.add('in'))}).catch(()=>{document.getElementById('speaking').hidden=true});})();
+</script>
 <section class="work" id="work">
   <div class="wrap">
     <div class="head"><div><div class="eyebrow"><b></b>Projects</div><h2>Things I've <span class="hl">Built</span><svg class="spark" viewBox="0 0 20 20"><use href="#tick"/></svg></h2></div><a class="btn car" href="https://kixara.com" style="font-size:13px">Visit Kixara <i>→</i></a></div>
