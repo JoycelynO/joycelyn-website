@@ -151,119 +151,6 @@ nav.open .burger span{background:transparent}nav.open .burger span::before{trans
 <div class="marq" aria-hidden="true"><div class="track" id="track"></div></div>
 
 <style>
-.nl{padding:clamp(56px,7vw,96px) 0 0}
-.nlbox{position:relative;overflow:hidden;border-radius:32px;background:var(--esp);color:#fff;padding:clamp(28px,5vw,60px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
-.nlbox::before{content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;border:56px solid #c4834526}
-.nlbox h2{font-size:clamp(28px,4vw,44px)}.nlbox .eyebrow b::before{background:#fff}
-.nlbox>div>p{color:#dccdc1;margin:14px 0 0;max-width:46ch}
-.perks{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px}
-.perks li{display:flex;gap:14px;align-items:flex-start}.perks b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--car);color:var(--esp);display:grid;place-items:center;font-size:14px}.perks span{color:#efe4da}
-.issue{position:relative;background:#fff;color:var(--ink);border-radius:24px;padding:24px;box-shadow:0 24px 50px #0000004d;transform:rotate(1.5deg)}
-.issue .top{display:flex;align-items:center;gap:12px;padding-bottom:6px}
-.issue .top img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--car)}.issue .top small{display:block;color:var(--mute);font-size:13px}
-.issue h3{font-size:18px;margin:16px 0 8px}.nlbox .issue p{max-width:none;margin:0 0 18px;color:var(--mute);font-size:15px}
-.nlbig{display:flex;gap:6px;background:#fff;box-shadow:0 6px 20px #2415101f;border-radius:99px;padding:5px 5px 5px 18px;border:0}
-.nlbig input{flex:1;border:0;outline:0;background:none;font:16px Poppins,system-ui,sans-serif;min-height:44px;color:var(--ink)}
-.issue .fine{margin:10px 0 0;font-size:13px}
-@media(max-width:860px){.nlbox{grid-template-columns:1fr}.issue{transform:none}}
-@media(max-width:480px){.nlbig{flex-direction:column;align-items:stretch;border-radius:22px;padding:8px}.nlbig input{text-align:center}.issue{padding:20px}}
-</style>
-<section class="nl" id="newsletter">
-  <div class="wrap">
-    <div class="nlbox">
-      <div>
-        <div class="eyebrow"><b></b>The Operator's Notes · weekly newsletter</div>
-        <h2>Build a business that <span class="hl">runs without you</span><svg class="spark" viewBox="0 0 20 20"><use href="#tick"/></svg></h2>
-        <p>Practical notes from building Kixara and working with clients through Illusiv Consulting, for founders and teams who want their business to run on systems, not stress.</p>
-        <ul class="perks">
-          <li><b>1</b><span>AI tools and workflows that save you hours every week</span></li>
-          <li><b>2</b><span>How to run a small business like a real company: orders, payments, customers</span></li>
-          <li><b>3</b><span>Behind the scenes of building a product in a brand-new category</span></li>
-        </ul>
-      </div>
-      <div class="issue">
-        <div class="top"><img src="face.webp" alt=""><div><b>Joycelyn Otchere</b><small>Weekly tips for founders</small></div></div>
-        <h3>Get The Operator's Notes</h3>
-        <p>Join founders, operators and small business owners learning to build smarter.</p>
-        <form class="nlbig nlf" action="https://app.kit.com/forms/10297224/subscriptions" method="post">
-          <label class="vh" for="nl-email">Email address</label>
-          <input id="nl-email" name="email_address" type="email" required placeholder="Enter your email">
-          <button type="submit">Subscribe <i>→</i></button>
-        </form>
-        <p class="fine" style="color:var(--mute)">Unsubscribe anytime.</p>
-      </div>
-    </div>
-  </div>
-</section>
-<style>
-.events{padding:clamp(56px,7vw,96px) 0 0}.events[hidden]{display:none}
-.events .head h2{font-size:clamp(26px,3.6vw,40px)}
-.ev{display:grid;grid-template-columns:260px 1fr;gap:0;background:#fff;border-radius:28px;box-shadow:0 10px 34px #2415101c;overflow:hidden;margin-bottom:18px}
-.ev-date{background:var(--esp);color:#fff;padding:30px 28px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;position:relative;overflow:hidden}
-.ev-date::after{content:"";position:absolute;right:-70px;bottom:-70px;width:200px;height:200px;border-radius:50%;border:26px solid #c4834533}
-.ev-tag{align-self:flex-start;background:var(--car);color:var(--esp);font-size:13px;font-weight:600;border-radius:99px;padding:6px 14px}
-.ev-mon{font-size:15px;font-weight:500;color:var(--car2);letter-spacing:.08em;text-transform:uppercase}
-.ev-day{font-size:clamp(52px,6vw,72px);font-weight:700;line-height:1;margin:6px 0 4px}
-.ev-run{font-size:14px;color:#d9cabd;position:relative;z-index:1}
-.ev-body{padding:clamp(24px,3vw,36px)}
-.ev-body h3{font-size:clamp(22px,2.6vw,30px);line-height:1.2;margin:0 0 10px}
-.ev-when{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;font-weight:500;color:var(--ink);margin-bottom:14px}.ev-when span{display:flex;align-items:center;gap:8px}.ev-when span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--car)}
-.ev-sum{color:var(--mute);font-size:15.5px;margin:0 0 22px;max-width:62ch}
-.ev-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:20px}
-.ev-facts div{background:#fff;border-radius:16px;padding:14px 16px;box-shadow:0 4px 16px #24151012}
-.ev-facts b{display:block;font-size:clamp(18px,2vw,22px);color:var(--esp)}.ev-facts span{font-size:12.5px;color:var(--mute);line-height:1.35;display:block}
-.ev-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.ev-note{font-size:13.5px;color:var(--mute);margin:0;max-width:46ch}
-.ev .btn.car{background:var(--car);border-color:var(--car);color:var(--ink)}.ev .btn.car:hover{background:#b8773b;border-color:#b8773b}
-@media(max-width:860px){.ev{grid-template-columns:1fr}.ev-date{flex-direction:row;align-items:flex-end;padding:24px}.ev-facts{grid-template-columns:repeat(2,1fr)}}
-</style>
-<section class="events" id="events" hidden>
-  <div class="wrap">
-    <div class="head"><div><div class="eyebrow"><b></b>Upcoming Events</div><h2>Learn with me <span class="hl">live</span><svg class="spark" viewBox="0 0 20 20"><use href="#tick"/></svg></h2></div></div>
-    <div id="ev-list"></div>
-  </div>
-</section>
-<script>
-(function(){const M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-fetch('events.json',{cache:'no-cache'}).then(r=>r.json()).then(list=>{const today=new Date().toISOString().slice(0,10);
- const up=list.filter(e=>(e.end||e.start)>=today).sort((a,b)=>a.start<b.start?-1:1);if(!up.length)return;
- document.getElementById('ev-list').innerHTML=up.map(e=>{const d=new Date(e.start+'T12:00:00'),en=e.end&&e.end!==e.start?new Date(e.end+'T12:00:00'):null;
-  const run=en?'Runs to '+en.getDate()+' '+M[en.getMonth()]+' '+en.getFullYear():d.getFullYear();
-  return `<article class="ev"><div class="ev-date">${e.tag?`<span class="ev-tag">${esc(e.tag)}</span>`:''}<div><div class="ev-mon">Starts ${M[d.getMonth()]} ${d.getFullYear()}</div><div class="ev-day">${d.getDate()}</div><div class="ev-run">${esc(run)}</div></div></div>
-  <div class="ev-body"><h3>${esc(e.title)}</h3><div class="ev-when">${e.when?`<span>${esc(e.when)}</span>`:''}${e.times?`<span>${esc(e.times)}</span>`:''}</div><p class="ev-sum">${esc(e.summary)}</p>
-  ${(e.facts||[]).length?`<div class="ev-facts">${e.facts.map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('')}</div>`:''}
-  <div class="ev-foot"><p class="ev-note">${esc(e.note)}</p>${e.link?`<a class="btn car" href="${esc(e.link)}">${esc(e.cta||'Register')} <i>→</i></a>`:''}</div></div></article>`}).join('');
- document.getElementById('events').hidden=false;document.querySelectorAll('.nav-ev').forEach(a=>a.hidden=false);}).catch(()=>{});})();
-</script>
-
-<style>
-.services{padding:clamp(56px,7vw,96px) 0}
-.head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
-.head h2{font-size:clamp(26px,3.6vw,40px)}
-.svc{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.svc li{position:relative;color:var(--ink);filter:drop-shadow(0 6px 14px #24151014)}
-.svc li::before{content:"";position:absolute;inset:0;background:var(--row);clip-path:polygon(0 16%,20% 16%,23% 0,100% 0,100% 100%,23% 100%,20% 84%,0 84%);transition:background .3s}
-.svc button{all:unset;box-sizing:border-box;position:relative;width:100%;display:grid;grid-template-columns:23% 1fr 44px;align-items:center;padding:22px 22px 22px 0;cursor:pointer;min-height:76px}
-.svc .n{display:flex;align-items:center;gap:8px;padding-left:20px;font:600 12px Poppins;color:var(--car)}.svc .n::after{content:"";flex:1;border-top:2px dotted #d9c9bb;margin-right:18px}
-.svc h3{font-size:clamp(17px,2vw,22px)}
-.svc .ar{width:34px;height:34px;border-radius:50%;background:var(--car);color:var(--esp);display:grid;place-items:center;font-weight:700;transition:transform .3s}
-.svc .body{display:none;position:relative;padding:0 22px 26px 23%}
-.svc .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.svc .tags span{font-size:13px;background:#ffffff1a;border-radius:99px;padding:6px 13px}
-.svc .body p{margin:0;max-width:56ch;color:#d9cabd;font-size:15px}
-.svc li.on{color:#fff}.svc li.on::before{background:var(--esp);clip-path:polygon(0 8%,20% 8%,22% 0,100% 0,100% 92%,98% 100%,23% 100%,21% 92%,0 92%)}.svc li.on .body{display:block}.svc li.on .ar{transform:rotate(90deg)}
-@media(max-width:640px){.svc li::before,.svc li.on::before{clip-path:none;border-radius:18px}.svc button{grid-template-columns:52px 1fr 40px;padding-left:0}.svc .n::after{display:none}.svc .body{padding-left:52px}}
-</style>
-<section class="services" id="services">
-  <div class="wrap">
-    <div class="head">
-      <div><div class="eyebrow"><b></b>My Services</div><h2>How I Bring <span class="hl">Systems to Life</span><svg class="spark" viewBox="0 0 20 20"><use href="#tick"/></svg></h2></div>
-      <a class="btn car" href="https://calendar.app.google/ZAv1asUXdLbtThfFA" style="font-size:13px">Work With Me <i>→</i></a>
-    </div>
-    <ul class="svc" id="svc"></ul>
-  </div>
-</section>
-
-<style>
 .about{background:var(--esp);color:#fff;border-top:5px solid var(--car);padding:clamp(56px,7vw,96px) 0;overflow:hidden}
 .ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,6vw,80px);align-items:center}
 .card{position:relative;max-width:420px;margin-top:60px}
@@ -305,6 +192,74 @@ fetch('events.json',{cache:'no-cache'}).then(r=>r.json()).then(list=>{const toda
     </div>
   </div>
 </section>
+
+<style>
+.services{padding:clamp(56px,7vw,96px) 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.head h2{font-size:clamp(26px,3.6vw,40px)}
+.svc{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.svc li{position:relative;color:var(--ink);filter:drop-shadow(0 6px 14px #24151014)}
+.svc li::before{content:"";position:absolute;inset:0;background:var(--row);clip-path:polygon(0 16%,20% 16%,23% 0,100% 0,100% 100%,23% 100%,20% 84%,0 84%);transition:background .3s}
+.svc button{all:unset;box-sizing:border-box;position:relative;width:100%;display:grid;grid-template-columns:23% 1fr 44px;align-items:center;padding:22px 22px 22px 0;cursor:pointer;min-height:76px}
+.svc .n{display:flex;align-items:center;gap:8px;padding-left:20px;font:600 12px Poppins;color:var(--car)}.svc .n::after{content:"";flex:1;border-top:2px dotted #d9c9bb;margin-right:18px}
+.svc h3{font-size:clamp(17px,2vw,22px)}
+.svc .ar{width:34px;height:34px;border-radius:50%;background:var(--car);color:var(--esp);display:grid;place-items:center;font-weight:700;transition:transform .3s}
+.svc .body{display:none;position:relative;padding:0 22px 26px 23%}
+.svc .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.svc .tags span{font-size:13px;background:#ffffff1a;border-radius:99px;padding:6px 13px}
+.svc .body p{margin:0;max-width:56ch;color:#d9cabd;font-size:15px}
+.svc li.on{color:#fff}.svc li.on::before{background:var(--esp);clip-path:polygon(0 8%,20% 8%,22% 0,100% 0,100% 92%,98% 100%,23% 100%,21% 92%,0 92%)}.svc li.on .body{display:block}.svc li.on .ar{transform:rotate(90deg)}
+@media(max-width:640px){.svc li::before,.svc li.on::before{clip-path:none;border-radius:18px}.svc button{grid-template-columns:52px 1fr 40px;padding-left:0}.svc .n::after{display:none}.svc .body{padding-left:52px}}
+</style>
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow"><b></b>My Services</div><h2>How I Bring <span class="hl">Systems to Life</span><svg class="spark" viewBox="0 0 20 20"><use href="#tick"/></svg></h2></div>
+      <a class="btn car" href="https://calendar.app.google/ZAv1asUXdLbtThfFA" style="font-size:13px">Work With Me <i>→</i></a>
+    </div>
+    <ul class="svc" id="svc"></ul>
+  </div>
+</section>
+
+<style>
+.events{padding:clamp(56px,7vw,96px) 0 0}.events[hidden]{display:none}
+.events .head h2{font-size:clamp(26px,3.6vw,40px)}
+.ev{display:grid;grid-template-columns:260px 1fr;gap:0;background:#fff;border-radius:28px;box-shadow:0 10px 34px #2415101c;overflow:hidden;margin-bottom:18px}
+.ev-date{background:var(--esp);color:#fff;padding:30px 28px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;position:relative;overflow:hidden}
+.ev-date::after{content:"";position:absolute;right:-70px;bottom:-70px;width:200px;height:200px;border-radius:50%;border:26px solid #c4834533}
+.ev-tag{align-self:flex-start;background:var(--car);color:var(--esp);font-size:13px;font-weight:600;border-radius:99px;padding:6px 14px}
+.ev-mon{font-size:15px;font-weight:500;color:var(--car2);letter-spacing:.08em;text-transform:uppercase}
+.ev-day{font-size:clamp(52px,6vw,72px);font-weight:700;line-height:1;margin:6px 0 4px}
+.ev-run{font-size:14px;color:#d9cabd;position:relative;z-index:1}
+.ev-body{padding:clamp(24px,3vw,36px)}
+.ev-body h3{font-size:clamp(22px,2.6vw,30px);line-height:1.2;margin:0 0 10px}
+.ev-when{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;font-weight:500;color:var(--ink);margin-bottom:14px}.ev-when span{display:flex;align-items:center;gap:8px}.ev-when span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--car)}
+.ev-sum{color:var(--mute);font-size:15.5px;margin:0 0 22px;max-width:62ch}
+.ev-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:20px}
+.ev-facts div{background:#fff;border-radius:16px;padding:14px 16px;box-shadow:0 4px 16px #24151012}
+.ev-facts b{display:block;font-size:clamp(18px,2vw,22px);color:var(--esp)}.ev-facts span{font-size:12.5px;color:var(--mute);line-height:1.35;display:block}
+.ev-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.ev-note{font-size:13.5px;color:var(--mute);margin:0;max-width:46ch}
+.ev .btn.car{background:var(--car);border-color:var(--car);color:var(--ink)}.ev .btn.car:hover{background:#b8773b;border-color:#b8773b}
+@media(max-width:860px){.ev{grid-template-columns:1fr}.ev-date{flex-direction:row;align-items:flex-end;padding:24px}.ev-facts{grid-template-columns:repeat(2,1fr)}}
+</style>
+<section class="events" id="events" hidden>
+  <div class="wrap">
+    <div class="head"><div><div class="eyebrow"><b></b>Upcoming Events</div><h2>Learn with me <span class="hl">live</span><svg class="spark" viewBox="0 0 20 20"><use href="#tick"/></svg></h2></div></div>
+    <div id="ev-list"></div>
+  </div>
+</section>
+<script>
+(function(){const M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+fetch('events.json',{cache:'no-cache'}).then(r=>r.json()).then(list=>{const today=new Date().toISOString().slice(0,10);
+ const up=list.filter(e=>(e.end||e.start)>=today).sort((a,b)=>a.start<b.start?-1:1);if(!up.length)return;
+ document.getElementById('ev-list').innerHTML=up.map(e=>{const d=new Date(e.start+'T12:00:00'),en=e.end&&e.end!==e.start?new Date(e.end+'T12:00:00'):null;
+  const run=en?'Runs to '+en.getDate()+' '+M[en.getMonth()]+' '+en.getFullYear():d.getFullYear();
+  return `<article class="ev"><div class="ev-date">${e.tag?`<span class="ev-tag">${esc(e.tag)}</span>`:''}<div><div class="ev-mon">Starts ${M[d.getMonth()]} ${d.getFullYear()}</div><div class="ev-day">${d.getDate()}</div><div class="ev-run">${esc(run)}</div></div></div>
+  <div class="ev-body"><h3>${esc(e.title)}</h3><div class="ev-when">${e.when?`<span>${esc(e.when)}</span>`:''}${e.times?`<span>${esc(e.times)}</span>`:''}</div><p class="ev-sum">${esc(e.summary)}</p>
+  ${(e.facts||[]).length?`<div class="ev-facts">${e.facts.map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('')}</div>`:''}
+  <div class="ev-foot"><p class="ev-note">${esc(e.note)}</p>${e.link?`<a class="btn car" href="${esc(e.link)}">${esc(e.cta||'Register')} <i>→</i></a>`:''}</div></div></article>`}).join('');
+ document.getElementById('events').hidden=false;document.querySelectorAll('.nav-ev').forEach(a=>a.hidden=false);}).catch(()=>{});})();
+</script>
 
 <style>
 .journey{padding:clamp(56px,7vw,96px) 0 0}
@@ -442,6 +397,51 @@ footer{background:#fff;color:var(--mute);font-size:14px;border-top:1px solid var
       <a class="lk" href="mailto:joycelynotchere@illusivconsulting.com"><span class="ico env" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><b>Email me</b><small>joycelynotchere@<wbr>illusivconsulting.com</small></span><i class="go">↗</i></a>
       <a class="lk" href="https://www.linkedin.com/in/joycelynotchere"><img class="dp" src="face.webp" alt=""><span><b>Joycelyn Otchere</b><small>Connect on LinkedIn</small></span><i class="go">↗</i></a>
       <a class="lk" href="https://www.instagram.com/joycelynoa__/"><span class="ico cam" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></span><span><b>@joycelynoa__</b><small>Follow on Instagram</small></span><i class="go">↗</i></a>
+    </div>
+  </div>
+</section>
+<style>
+.nl{padding:clamp(56px,7vw,96px) 0 0}
+.nlbox{position:relative;overflow:hidden;border-radius:32px;background:var(--esp);color:#fff;padding:clamp(28px,5vw,60px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.nlbox::before{content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;border:56px solid #c4834526}
+.nlbox h2{font-size:clamp(28px,4vw,44px)}.nlbox .eyebrow b::before{background:#fff}
+.nlbox>div>p{color:#dccdc1;margin:14px 0 0;max-width:46ch}
+.perks{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px}
+.perks li{display:flex;gap:14px;align-items:flex-start}.perks b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--car);color:var(--esp);display:grid;place-items:center;font-size:14px}.perks span{color:#efe4da}
+.issue{position:relative;background:#fff;color:var(--ink);border-radius:24px;padding:24px;box-shadow:0 24px 50px #0000004d;transform:rotate(1.5deg)}
+.issue .top{display:flex;align-items:center;gap:12px;padding-bottom:6px}
+.issue .top img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--car)}.issue .top small{display:block;color:var(--mute);font-size:13px}
+.issue h3{font-size:18px;margin:16px 0 8px}.nlbox .issue p{max-width:none;margin:0 0 18px;color:var(--mute);font-size:15px}
+.nlbig{display:flex;gap:6px;background:#fff;box-shadow:0 6px 20px #2415101f;border-radius:99px;padding:5px 5px 5px 18px;border:0}
+.nlbig input{flex:1;border:0;outline:0;background:none;font:16px Poppins,system-ui,sans-serif;min-height:44px;color:var(--ink)}
+.issue .fine{margin:10px 0 0;font-size:13px}
+@media(max-width:860px){.nlbox{grid-template-columns:1fr}.issue{transform:none}}
+@media(max-width:480px){.nlbig{flex-direction:column;align-items:stretch;border-radius:22px;padding:8px}.nlbig input{text-align:center}.issue{padding:20px}}
+</style>
+<section class="nl" id="newsletter">
+  <div class="wrap">
+    <div class="nlbox">
+      <div>
+        <div class="eyebrow"><b></b>The Operator's Notes · weekly newsletter</div>
+        <h2>Build a business that <span class="hl">runs without you</span><svg class="spark" viewBox="0 0 20 20"><use href="#tick"/></svg></h2>
+        <p>Practical notes from building Kixara and working with clients through Illusiv Consulting, for founders and teams who want their business to run on systems, not stress.</p>
+        <ul class="perks">
+          <li><b>1</b><span>AI tools and workflows that save you hours every week</span></li>
+          <li><b>2</b><span>How to run a small business like a real company: orders, payments, customers</span></li>
+          <li><b>3</b><span>Behind the scenes of building a product in a brand-new category</span></li>
+        </ul>
+      </div>
+      <div class="issue">
+        <div class="top"><img src="face.webp" alt=""><div><b>Joycelyn Otchere</b><small>Weekly tips for founders</small></div></div>
+        <h3>Get The Operator's Notes</h3>
+        <p>Join founders, operators and small business owners learning to build smarter.</p>
+        <form class="nlbig nlf" action="https://app.kit.com/forms/10297224/subscriptions" method="post">
+          <label class="vh" for="nl-email">Email address</label>
+          <input id="nl-email" name="email_address" type="email" required placeholder="Enter your email">
+          <button type="submit">Subscribe <i>→</i></button>
+        </form>
+        <p class="fine" style="color:var(--mute)">Unsubscribe anytime.</p>
+      </div>
     </div>
   </div>
 </section>
