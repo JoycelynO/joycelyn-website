@@ -223,7 +223,7 @@ nav.open .burger span{background:transparent}nav.open .burger span::before{trans
 .ev-run{font-size:14px;color:#d9cabd;position:relative;z-index:1}
 .ev-body{padding:clamp(24px,3vw,36px)}
 .ev-body h3{font-size:clamp(22px,2.6vw,30px);line-height:1.2;margin:0 0 10px}
-.ev-when{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;font-weight:500;color:var(--ink);margin-bottom:14px}.ev-when span{display:flex;align-items:center;gap:8px}.ev-when span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--car)}
+.ev-when{display:flex;flex-direction:column;gap:10px;margin:4px 0 16px}.ev-row{display:flex;flex-wrap:wrap;gap:8px 22px}.ev-it{display:flex;align-items:center;gap:9px;font-size:15px;font-weight:600;color:var(--esp)}.ev-it svg{width:20px;height:20px;color:var(--car);flex:none}
 .ev-sum{color:var(--mute);font-size:15.5px;margin:0 0 22px;max-width:62ch}
 .ev-line{margin:0 0 20px;font-size:15px;font-weight:600;color:var(--esp)}
 .ev-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:20px}
@@ -247,8 +247,7 @@ fetch('events.json',{cache:'no-cache'}).then(r=>r.json()).then(list=>{const toda
  document.getElementById('ev-list').innerHTML=up.map(e=>{const d=new Date(e.start+'T12:00:00'),en=e.end&&e.end!==e.start?new Date(e.end+'T12:00:00'):null;
   const run=en?'Runs to '+en.getDate()+' '+M[en.getMonth()]+' '+en.getFullYear():d.getFullYear();
   return `<article class="ev"><div class="ev-date">${e.tag?`<span class="ev-tag">${esc(e.tag)}</span>`:''}<div><div class="ev-mon">Starts ${M[d.getMonth()]} ${d.getFullYear()}</div><div class="ev-day">${d.getDate()}</div><div class="ev-run">${esc(run)}</div></div></div>
-  <div class="ev-body"><h3>${esc(e.title)}</h3><div class="ev-when">${e.when?`<span>${esc(e.when)}</span>`:''}${e.times?`<span>${esc(e.times)}</span>`:''}</div><p class="ev-sum">${esc(e.summary)}</p>
-  ${e.line?`<p class="ev-line">${esc(e.line)}</p>`:''}
+  <div class="ev-body"><h3>${esc(e.title)}</h3><div class="ev-when">${e.when?`<span class="ev-it"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg>${esc(e.when)}</span>`:''}${(e.items||[]).length?`<div class="ev-row">${e.items.map(x=>`<span class="ev-it">${({live:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="14" height="14" rx="3"/><path d="m16.5 10 5-3v10l-5-3"/></svg>',seat:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14.5c2.4 0 4 1.4 4.6 4"/></svg>'})[x[0]]||''}${esc(x[1])}</span>`).join('')}</div>`:''}</div><p class="ev-sum">${esc(e.summary)}</p>
   <div class="ev-foot"><p class="ev-note">${esc(e.note)}</p>${e.link?`<a class="btn car" href="${esc(e.link)}">${esc(e.cta||'Register')} <i>→</i></a>`:''}</div></div></article>`}).join('');
  document.getElementById('events').hidden=false;document.querySelectorAll('.nav-ev').forEach(a=>a.hidden=false);}).catch(()=>{});})();
 </script>
